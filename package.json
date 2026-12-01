@@ -1,6 +1,6 @@
 {
 	"name": "pi-skills",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Curated, self-authored skills for the pi coding agent: each one earns its place by changing what the model does, not by how it is written.",
 	"keywords": ["pi-package", "pi-skills", "skills"],
 	"license": "MIT",
@@ -8,6 +8,16 @@
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/cai7199/pi-skills.git"
+	},
+	"bugs": {
+		"url": "https://github.com/cai7199/pi-skills/issues"
+	},
+	"engines": {
+		"node": ">=22.19"
+	},
+	"scripts": {
+		"pack-check": "node scripts/pack-check.mjs",
+		"prepublishOnly": "node scripts/pack-check.mjs"
 	},
 	"files": ["skills/", "README.md", "CHANGELOG.md", "LICENSE"],
 	"pi": {

@@ -10,7 +10,13 @@ Only self-authored skills ship in this repo, so one MIT `LICENSE` covers everyth
 pi install git:github.com/cai7199/pi-skills
 ```
 
-Skills land under `~/.pi/agent/git/github.com/cai7199/pi-skills/skills/`. Update with `pi update --extensions`, remove with `pi remove git:github.com/cai7199/pi-skills`.
+Or straight from npm, once you prefer a versioned artifact over a moving branch:
+
+```bash
+pi install npm:pi-skills
+```
+
+Skills land under `~/.pi/agent/git/github.com/cai7199/pi-skills/skills/` (or `~/.pi/agent/npm/node_modules/pi-skills/skills/`). Update with `pi update --extensions`, remove with `pi remove git:github.com/cai7199/pi-skills`.
 
 Installing only adds them to the skill list — it does not describe when to use them. That is what [`pi-skill-latch`](https://github.com/cai7199/pi-skill-latch) is for: it replaces pi's always-on skill table with an on-demand one, and decides which skill gets surfaced by matching the user's own words against a trigger list you write. Without it, pi shows every installed skill to the model on every request (fine, just costs bytes).
 
@@ -25,3 +31,11 @@ The scanner is a reference implementation, not a linter for your repo: run it ou
 ## License
 
 MIT — see `LICENSE`.
+
+## Releasing
+
+```bash
+npm run pack-check   # 技能自洽 + 无绝对路径/密钥 + npm pack 清单完整
+```
+
+`prepublishOnly` 跑同一个脚本，所以 `npm publish` 不会发一个空包出去。
