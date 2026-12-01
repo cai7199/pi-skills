@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 范例副本：`pi-manager` 仓 `local/scripts/prompt-check.mjs` 的快照，作为
+ * 范例副本：上游闸门 `local/scripts/prompt-check.mjs` 的快照，作为
  * prompt-schema-contract skill 的「完整参考实现」。两边独立演化：
  * 改仓内闸门改原件，改 skill 范例改这里；换项目时按
  * `../references/adapt-to-project.md` 改造（哪些通用、哪些项目绑定）。
