@@ -8,6 +8,7 @@ Packaging, before anything else gets added.
   can be published as-is: metadata complete, `pi.skills` resolves, each skill's frontmatter `name` matches
   its directory, no absolute paths or secrets in shipped files, and `npm pack` really contains every
   `SKILL.md`. Without the last check a wrong `files` entry ships a package that installs to nothing.
+- `prompt-schema-contract`: tool guidelines are flat; a guideline that only makes sense for one tool must name it.
 - `npm:` install path documented next to the `git:` one.
 - `engines.node >= 22.19`; `bugs` URL.
 

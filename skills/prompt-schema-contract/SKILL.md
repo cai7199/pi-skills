@@ -45,6 +45,8 @@ The `tools.<name>` row is harness-bound; re-bind it per host — see `references
 | L3 field description | filling this field | meaning, relative to what, decision rule, example |
 | L4 structure | enforced on submit | `required` / `enum` / `maxItems` / `maxLength` / unions / normalization |
 
+**Tool guidelines are flat.** A tool's `promptGuidelines` are appended to `<rules>` as bare bullets, with no tool-name prefix, and only while that tool is active. If the guideline only makes sense for that tool, name it (`Use search_skills when...`), never "this tool" or "the tool". A norm for every tool belongs in extension-level guidelines, not one tool's list.
+
 L1 never says how to fill a field; L2 never repeats field detail; L3 gives examples, not numbers.
 
 **Homing a sentence** — the same words go to different places by timing: "folds context into summaries; body read only on use" → L1, while choosing; "`uncovered` names the surfaces the scanner cannot load, and why" → L3, while filling; "at most 3 tasks" → L4 `maxItems`. "Be careful with paths" → nowhere, unless it changes a choice before the call, and then it is a norm whose home is L0 or the work's skill.
